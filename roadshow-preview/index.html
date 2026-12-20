@@ -300,6 +300,23 @@
       .stage-view{height:auto;min-height:100%}
       .anime-panel{margin:auto 0}
     }
+
+    /* ===== 放大版：页面与字体 ===== */
+    @media (min-width:821px){
+      html{font-size:clamp(17px,1.12vw,20px)}
+      .chrome-container{max-width:1280px}
+      main{max-width:1280px!important}
+      .nav-pill{height:44px;font-size:16px;padding:0 18px}
+      .fullscreen-pill{height:44px;font-size:16px}
+      label:has(> img[id^="qr-img"]){width:clamp(156px,17vw,208px)!important}
+      #evidence-modal .anime-panel{width:min(860px,96vw)}
+      #evidence-modal label{height:min(64dvh,470px)}
+      #evidence-modal .grid-cols-2>div{max-width:270px!important}
+    }
+    @media (min-width:1400px){
+      .chrome-container{max-width:1360px}
+      main{max-width:1360px!important}
+    }
   </style>
 </head>
 <body class="bg-base-pattern flex flex-col justify-between">
