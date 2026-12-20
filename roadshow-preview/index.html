@@ -335,6 +335,10 @@
       #evidence-modal .grid-cols-2>div{max-width:330px!important}
       footer .btn-3d-white,footer .btn-3d-yellow{font-size:18px;padding:10px 28px}
     }
+
+    /* ===== 教学视频原样嵌入 ===== */
+    #stage-3 .aspect-\[9\/16\]{max-height:min(62dvh,560px)!important}
+    #demo-video-player{background:#000}
   </style>
 </head>
 <body class="bg-base-pattern flex flex-col justify-between">
@@ -700,15 +704,14 @@
               </svg>
               教学视频
             </span>
-            <label class="px-2.5 py-1 rounded-full bg-yellow-300 border border-amber-950 text-xs font-black cursor-pointer hover:bg-yellow-400">
-              加载视频
+            <label class="hidden">加载视频
               <input id="video-upload-input" type="file" accept="video/*" class="hidden" />
             </label>
           </div>
 
           <div class="relative w-full aspect-[9/16] max-h-[340px] rounded-[18px] bg-amber-950/90 border-[3px] border-amber-950 shadow-[0_3px_0_#D97706] overflow-hidden flex items-center justify-center">
-            <video id="demo-video-player" controls class="hidden w-full h-full object-contain bg-black"></video>
-            <div id="video-placeholder" class="text-center p-3.5 space-y-2 text-amber-100">
+            <video id="demo-video-player" controls preload="metadata" playsinline src="https://github.com/brown-crown/vibecoding-showcase/releases/download/video1/teach-video.mp4" class="w-full h-full object-contain bg-black"></video>
+            <div id="video-placeholder" class="hidden text-center p-3.5 space-y-2 text-amber-100">
               <div class="text-xs font-black text-yellow-300">竖屏手机教学视频位</div>
               <p class="text-[11px] text-amber-200/90 leading-relaxed">
                 演示从 AI 导出 <code class="bg-amber-900 px-1 py-0.5 rounded">index.html</code> → 上传 GitHub → 开启 Pages 生成链接
